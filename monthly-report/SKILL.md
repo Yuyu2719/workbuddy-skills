@@ -1,4 +1,3 @@
-[SKILL.md](https://github.com/user-attachments/files/36028437/SKILL.md)
 ---
 name: monthly-report
 description: Target / TSC 跨境电商月报的制作与核查。当用户要求制作、填写、核对、检查 Target 或 Tractor Supply (TSC) 月度销售报表（月报），或对账销售额/银行收款/应收未收/FOB/ELC/营销费用/毛利，排查差额（如 5.09、19.45、59.50、100 元）时使用。触发词：月报、月度销售报表、Target月报、TSC月报、应收未收、银行收款对账、营销费用、总营销毛利、月报核查、差额诊断、对账检查。默认只读核查，未经用户明确确认不得修改任何月报源文件。
